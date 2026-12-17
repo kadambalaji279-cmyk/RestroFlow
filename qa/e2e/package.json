@@ -1,0 +1,16 @@
+{
+  "name": "restroflow-qa",
+  "private": true,
+  "type": "module",
+  "description": "Playwright end-to-end QA suites used while building RestroFlow.",
+  "scripts": {
+    "smoke": "node smoke.mjs",
+    "pos": "node flow-pos.mjs",
+    "admin": "node flow-admin.mjs",
+    "staff-mobile": "node flow-staff-mobile.mjs",
+    "screenshots": "node capture-screenshots.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.66.0"
+  }
+}

@@ -1,0 +1,36 @@
+# Build outputs
+backend/target/
+frontend/dist/
+frontend/node_modules/
+node_modules/
+*.class
+*.jar
+*.war
+
+# Local tooling & runtime data
+.local/
+uploads/
+*.log
+*.pid
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+!.env.production.example
+application-local.yml
+application-secret.yml
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+coverage/
+playwright-report/
+test-results/
+screenshots/tmp/
